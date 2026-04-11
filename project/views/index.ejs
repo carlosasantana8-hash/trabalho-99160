@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Arquivo de Personagens Node.js</title>
+    <link rel="stylesheet" href="/style.css"> <!-- Carrega o CSS estático -->
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Catálogo de Personagens (Node.js)</h1> <!-- Título da página -->
+
+        <!-- Formulário para adicionar novo personagem via POST -->
+        <form action="/adicionar" method="POST">
+            <input type="text" name="nome" placeholder="Nome do Personagem" required> <!-- Campo para nome -->
+            <input type="text" name="serie" placeholder="Série" required> <!-- Campo para série -->
+            <textarea name="caracteristicas" placeholder="Características" required></textarea> <!-- Campo para características -->
+            <button type="submit">Guardar Personagem</button> <!-- Botão para enviar -->
+        </form>
+
+        <div class="cards-grid">
+            <!-- Loop EJS para renderizar cada personagem -->
+            <% personagens.forEach(p => { %>
+                <div class="card">
+                    <h3><%= p.nome %></h3> <!-- Exibe o nome -->
+                    <p><strong>Série:</strong> <%= p.serie %></p> <!-- Exibe a série -->
+                    <p><%= p.caracteristicas %></p> <!-- Exibe as características -->
+                    <!-- Formulário para deletar via POST -->
+                    <form action="/deletar/<%= p.id %>" method="POST" style="background:none; padding:0;">
+                        <button type="submit" class="delete-btn">Excluir</button> <!-- Botão para excluir -->
+                    </form>
+                </div>
+            <% }) %>
+        </div>
+    </div>
+</body>
+</html>

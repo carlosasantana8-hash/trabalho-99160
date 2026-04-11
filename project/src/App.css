@@ -1,0 +1,127 @@
+#root {
+  max-width: 1280px; /* Largura máxima do container principal */
+  margin: 0 auto; /* Centraliza horizontalmente */
+  padding: 2rem; /* Espaçamento interno */
+  text-align: center; /* Alinha texto ao centro */
+}
+
+h1 {
+  font-size: 2.5rem; /* Tamanho da fonte do título */
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 800; /* Peso da fonte (negrito) */
+  letter-spacing: -1px; /* Espaçamento entre letras */
+  background: linear-gradient(to right, #e50914, #ff5f6d); /* Gradiente de fundo */
+  -webkit-background-clip: text; /* Clipa o fundo ao texto (webkit) */
+  background-clip: text; /* Clipa o fundo ao texto */
+  -webkit-text-fill-color: transparent; /* Preenche o texto com transparência (webkit) */
+  color: transparent; /* Preenche o texto com transparência */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: auto;
+}
+
+.form-personagem {
+  background-color: #f9f9f9; /* Cor de fundo do formulário */
+  padding: 30px; /* Espaçamento interno */
+  border-radius: 12px; /* Bordas arredondadas */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra */
+  margin-bottom: 50px;
+  display: flex; /* Layout flexível */
+  flex-direction: column; /* Direção vertical */
+  gap: 15px; /* Espaço entre elementos */
+  max-width: 500px; /* Largura máxima */
+  margin-left: auto; /* Centraliza */
+  margin-right: auto;
+}
+
+.form-personagem input,
+.form-personagem textarea {
+  padding: 10px; /* Espaçamento interno dos campos */
+  border: 1px solid #ddd; /* Borda */
+  border-radius: 5px; /* Bordas arredondadas */
+  font-size: 16px; /* Tamanho da fonte */
+}
+
+.form-personagem textarea {
+  resize: vertical; /* Permite redimensionar verticalmente */
+  min-height: 80px; /* Altura mínima */
+}
+
+.form-personagem button {
+  padding: 12px; /* Espaçamento interno do botão */
+  background-color: #e50914; /* Cor de fundo */
+  color: white; /* Cor do texto */
+  border: none; /* Sem borda */
+  border-radius: 5px; /* Bordas arredondadas */
+  font-size: 16px; /* Tamanho da fonte */
+  cursor: pointer; /* Cursor de ponteiro */
+  transition: background-color 0.3s; /* Transição suave */
+}
+
+.form-personagem button:hover {
+  background-color: #ff5f6d; /* Cor ao passar o mouse */
+}
+
+.cards-grid {
+  display: flex; /* Layout em flex */
+  flex-direction: column; /* Direção vertical para lista */
+  gap: 20px; /* Espaço entre cards */
+  margin-top: 30px;
+  max-width: 600px; /* Largura máxima para a lista */
+  margin-left: auto; /* Centraliza */
+  margin-right: auto;
+}
+
+.card {
+  background-color: white; /* Fundo branco */
+  padding: 20px; /* Espaçamento interno */
+  border-radius: 12px; /* Bordas arredondadas */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra */
+  text-align: left; /* Alinhamento à esquerda */
+}
+
+.card h3 {
+  margin-top: 0; /* Remove margem superior */
+  color: #e50914; /* Cor do título */
+}
+
+.card p {
+  margin: 10px 0; /* Margem vertical */
+}
+
+.delete-btn {
+  background-color: #dc3545; /* Cor de fundo do botão excluir */
+  color: white;
+  border: none;
+  padding: 8px 12px; /* Espaçamento interno */
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: #c82333; /* Cor ao passar o mouse */
+}
+
+.personagens-area {
+  background-color: rgba(255, 255, 255, 0.9); /* Fundo semi-transparente */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin: 30px auto;
+}
+
+.personagens-area h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #e50914;
+}
